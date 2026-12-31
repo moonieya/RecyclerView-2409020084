@@ -28,4 +28,5 @@ tokoh pahlawan Indonesia menggunakan RecyclerView.
 7. R.A. Kartini
 
 ## OUTPUT
-Tampilan aplikasi dapat dilihat pada folder screenshots.
+Tampilan aplikasi dapat dilihat pada folder screenshots_OUTPUT.jpg
+
